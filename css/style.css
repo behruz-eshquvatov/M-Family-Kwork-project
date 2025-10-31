@@ -1728,7 +1728,7 @@ a:hover .arrow-icon {
    position: static;
    max-width: 1200px;
    margin: 0 auto;
-   padding: 0 20px; /* Adjust this padding as needed */
+   padding: 0 20px;
 }
 
 .cycle-title {
@@ -1748,13 +1748,13 @@ a:hover .arrow-icon {
    right: 0;
 }
 
-/* CYCLE CARDS WRAPPER - EXTENDS BEYOND CONTAINER */
+/* DESKTOP: CYCLE CARDS WRAPPER - EXTENDS BEYOND CONTAINER */
 .cycle-cards-wrapper {
    position: relative;
    overflow-x: auto;
    overflow-y: hidden;
-   width: 100vw; /* Full viewport width */
-   margin-left: calc(-50vw + 50%); /* Center align with container */
+   width: 100vw;
+   margin-left: calc(-50vw + 50%);
    cursor: grab;
    -webkit-overflow-scrolling: touch;
 }
@@ -1770,9 +1770,9 @@ a:hover .arrow-icon {
 .cycle-cards {
    display: flex;
    gap: 60px;
-   padding: -2px 0 40px;
+   padding: 20px 0 40px;
    width: max-content;
-   padding-left: calc(50vw - 600px + 20px); /* Align with container content */
+   padding-left: calc(50vw - 600px + 20px);
 }
 
 .cycle-card {
@@ -1818,14 +1818,10 @@ a:hover .arrow-icon {
    transform: translateY(0);
 }
 
-/* Mobile styles */
+/* Tablet styles */
 @media only screen and (max-width : 1199px) {
    .cycle {
        height: auto;
-   }
-   
-   .cycle-cards-wrapper {
-       padding-left: 20px; /* Use container padding on smaller screens */
    }
 }
 
@@ -1850,6 +1846,7 @@ a:hover .arrow-icon {
    }
 }
 
+/* MOBILE STYLES - Vertical layout with line and dots */
 @media only screen and (max-width : 600px) {
    .cycle-title {
        display: block;
@@ -1865,42 +1862,79 @@ a:hover .arrow-icon {
        padding: 0 23px;
    }
 
+   /* MOBILE: Remove horizontal slider styles */
    .cycle-cards-wrapper {
-       width: 100vw;
-       margin-left: calc(-50vw + 50%);
-       padding-left: 23px; /* Match container padding */
+       width: 100%;
+       margin-left: 0;
+       padding-left: 0;
+       overflow: visible;
+       cursor: default;
    }
 
+   /* MOBILE: Vertical column layout */
    .cycle-cards {
-       gap: 30px;
-       padding: 10px 0 20px;
+       display: flex;
+       flex-direction: column;
+       gap: 42px;
+       padding: 0;
+       width: 100%;
+       position: relative;
+       margin-left: 20px;
    }
 
    .cycle-card {
-       width: 240px;
+       width: 100%;
+       flex-shrink: 0;
+       display: flex;
+       flex-direction: column;
+       align-items: start;
        gap: 20px;
+       position: relative;
+   }
+
+   /* MOBILE: Remove the line images since we'll use our own line */
+   .cycle-card img {
+       display: none;
+   }
+
+   /* MOBILE: Vertical absolute line */
+   .absolute-line {
+       display: block;
+       position: absolute;
+       width: 1px;
+       /* height: calc(100% - 120px); */
+       height: auto;
+       background: linear-gradient(180deg, #666666 0%, #E3E3E3 100%);
+       left: 22.5px;
+       top: 124px;
+       bottom: 124px;
+   }
+
+   /* MOBILE: Dots on the line for each cycle item */
+   .cycle-card::before {
+       content: "";
+       width: 4px;
+       height: 4px;
+       background: #e8e8e8;
+       border-radius: 50%;
+       position: absolute;
+       left: -22px;
+       top: 8px;
    }
 
    .cycle-card-content h3 {
        font-weight: 500;
        font-size: 14px;
        line-height: 18px;
+       text-transform: uppercase;
        margin-bottom: 8px;
+       position: relative;
    }
 
    .cycle-card-content p {
        font-size: 13px;
        line-height: 16px;
-   }
-
-   .cycle-card img {
-       display: block;
-       width: 40px;
-       height: auto;
-   }
-
-   .absolute-line {
-       display: none;
+       color: #939393;
    }
 }
 
@@ -2545,5 +2579,6 @@ a.description-col {
       width: 10px;
    }
 }
+
 
 /* ===== FOOTER ENDS ===== */

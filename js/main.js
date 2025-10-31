@@ -277,7 +277,7 @@ document.addEventListener("DOMContentLoaded", function () {
     const scrollElements = document.querySelectorAll(".scroll-reveal");
 
     if (scrollElements.length === 0) {
-      console.log("No scroll-reveal elements found");
+    //   console.log("No scroll-reveal elements found");
       return;
     }
 
@@ -364,9 +364,9 @@ document.addEventListener("DOMContentLoaded", function () {
           const animatedEls = entry.target.querySelectorAll(
             "[data-animate='slide-up']"
           );
-          console.log(
-            `Found ${animatedEls.length} animated elements in section`
-          );
+        //   console.log(
+        //     `Found ${animatedEls.length} animated elements in section`
+        //   );
 
           const baseDelay = 0.1;
 
@@ -384,7 +384,7 @@ document.addEventListener("DOMContentLoaded", function () {
               }s`;
             });
 
-            console.log(`Animating element ${i} with delay ${delay}`);
+            // console.log(`Animating element ${i} with delay ${delay}`);
           });
 
           sectionObserver.unobserve(entry.target);
@@ -400,25 +400,35 @@ document.addEventListener("DOMContentLoaded", function () {
 
   // Observe all sections including cycle
   document.querySelectorAll("section").forEach((section) => {
-    console.log(`Observing section: ${section.className}`);
+    // console.log(`Observing section: ${section.className}`);
     sectionObserver.observe(section);
   });
   // Also add a fallback to ensure cycle cards are visible
-setTimeout(() => {
-    const cycleCards = document.querySelectorAll('.cycle-card[data-animate="slide-up"]');
-    cycleCards.forEach(card => {
-        if (!card.classList.contains('is-visible')) {
-            card.classList.add('is-visible');
-            const inners = card.querySelectorAll('.reveal-inner');
-            inners.forEach(inner => {
-                inner.style.transitionDelay = '0.3s';
-            });
-        }
+  setTimeout(() => {
+    const cycleCards = document.querySelectorAll(
+      '.cycle-card[data-animate="slide-up"]'
+    );
+    cycleCards.forEach((card) => {
+      if (!card.classList.contains("is-visible")) {
+        card.classList.add("is-visible");
+        const inners = card.querySelectorAll(".reveal-inner");
+        inners.forEach((inner) => {
+          inner.style.transitionDelay = "0.3s";
+        });
+      }
     });
-}, 2000);
+  }, 2000);
   // ===== HORIZONTAL SCROLL =====
   const initHorizontalScroll = (wrapper) => {
     if (!wrapper) return;
+
+    // Disable ONLY for cycle section on mobile
+    if (
+      wrapper.classList.contains("cycle-cards-wrapper") &&
+      window.innerWidth <= 600
+    ) {
+      return; // Skip initialization for cycle on mobile
+    }
 
     let isScrolling = false,
       startX,
@@ -491,7 +501,6 @@ setTimeout(() => {
       initHorizontalScroll(wrapper);
     }
   });
-
   // ===== FORM VALIDATION =====
   const form = document.getElementById("contactForm");
   if (form) {
@@ -510,7 +519,7 @@ setTimeout(() => {
       } else {
         phoneError.hidden = true;
         phoneInput.classList.remove("input-error");
-        console.log("Form submitted successfully!");
+        // console.log("Form submitted successfully!");
       }
     });
   }

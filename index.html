@@ -1,0 +1,913 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <!-- STYLE -->
+    <link rel="stylesheet" href="css/styles.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
+  </head>
+  <body>
+    <!-- HEADER STARTS -->
+    <header class="header">
+      <div class="container">
+        <a href="/" class="header-logo">
+          <img src="./images/logo.svg" alt="" />
+        </a>
+        <nav class="header-menu__desktop">
+          <a href="#">ПРОЕКТЫ</a>
+          <div class="header-btns">
+            <button class="header-icon search-icon">
+              <img src="./images/search-icon.svg" alt="Search" />
+            </button>
+
+            <button class="header-icon burger-icon">
+              <img src="./images/burger-icon.svg" alt="Menu" />
+            </button>
+          </div>
+        </nav>
+      </div>
+    </header>
+
+    <!-- SEARCH OVERLAY -->
+    <div class="search-overlay">
+      <div class="search-content">
+        <div class="container">
+          <div class="search-header">
+            <div class="search-title">Поиск</div>
+          </div>
+          <form class="search-form">
+            <input
+              type="text"
+              class="search-input"
+              placeholder="Введите текст поиска..."
+            />
+          </form>
+        </div>
+      </div>
+    </div>
+
+    <!-- MENU OVERLAY -->
+    <div class="header-overlay">
+      <nav class="header-menu">
+        <div class="container">
+          <div class="header-menu-side">
+            <div class="header-menu-col list">
+              <ul class="header-menu__list">
+                <li class="header-menu__list-item">
+                  <a href="/">О компании</a>
+                </li>
+                <li class="header-menu__list-item">
+                  <a href="/">Продукты</a>
+                </li>
+                <li class="header-menu__list-item">
+                  <a href="/">Проекты</a>
+                </li>
+              </ul>
+              <ul class="header-menu__list">
+                <li class="header-menu__list-item">
+                  <a href="/">Покупателю</a>
+                </li>
+                <li class="header-menu__list-item">
+                  <a href="/">Новости</a>
+                </li>
+                <li class="header-menu__list-item">
+                  <a href="/">Сотрудничество</a>
+                </li>
+              </ul>
+            </div>
+            <div class="header-cta-btn-container mobile">
+              <button class="header-cta-btn">Связаться</button>
+            </div>
+            <div class="header-menu-col contacts tablet">
+              <div class="header-contacts">
+                <button class="header-cta-btn no-mobile">Связаться</button>
+                <div class="header-contacts__media">
+                  <a href="/"
+                    ><img src="./images/messanger.svg" alt="Messenger"
+                  /></a>
+                  <a href="/"><img src="./images/ws.svg" alt="WhatsApp" /></a>
+                  <a href="/"><img src="./images/tg.svg" alt="Telegram" /></a>
+                  <a href="/"
+                    ><img src="./images/instagram.svg" alt="Instagram"
+                  /></a>
+                  <a href="/"><img src="./images/yt.svg" alt="YouTube" /></a>
+                  <a href="/"><img src="./images/vk.svg" alt="VK" /></a>
+                </div>
+              </div>
+              <div class="header-menu__bottom">
+                <div class="header-menu__bottom-title">Контакты</div>
+                <div class="header-menu__bottom-text">
+                  <a href="tel:+375447941111">+375 44 794 11 11</a> <br />
+                  <a href="tel:+375173747255">+375 17 374 72 55</a> <br />
+                  <a href="mailto:hello@mebelholl.by">hello@mebelholl.by</a>
+                </div>
+              </div>
+            </div>
+            <div class="header-menu-col">
+              <div class="header-menu__bottom">
+                <div class="header-menu__bottom-title">Салоны:</div>
+                <div class="header-menu__bottom-text">
+                  г. Минск, ул. Уманская, 54, <br />
+                  ТЦ «Глобо», второй этаж, <br />
+                  пав. № 25 (ст.м. Михалово)
+                </div>
+              </div>
+              <div class="header-menu__bottom">
+                <div class="header-menu__bottom-text">
+                  г. Минск, ул. Тимирязева 123/2, <br />
+                  ТЦ «Град», третий этаж, <br />
+                  пав. 333
+                </div>
+              </div>
+            </div>
+          </div>
+          <div class="header-menu-col contacts desktop">
+            <div class="header-contacts">
+              <button class="header-cta-btn">Связаться</button>
+              <div class="header-contacts__media">
+                <a href="/"
+                  ><img src="./images/messanger.svg" alt="Messenger"
+                /></a>
+                <a href="/"><img src="./images/ws.svg" alt="WhatsApp" /></a>
+                <a href="/"><img src="./images/tg.svg" alt="Telegram" /></a>
+                <a href="/"
+                  ><img src="./images/instagram.svg" alt="Instagram"
+                /></a>
+                <a href="/"><img src="./images/yt.svg" alt="YouTube" /></a>
+                <a href="/"><img src="./images/vk.svg" alt="VK" /></a>
+              </div>
+            </div>
+            <div class="header-menu__bottom">
+              <div class="header-menu__bottom-title">Контакты</div>
+              <div class="header-menu__bottom-text">
+                <a href="tel:+375447941111">+375 44 794 11 11</a> <br />
+                <a href="tel:+375173747255">+375 17 374 72 55</a> <br />
+                <a href="mailto:hello@mebelholl.by">hello@mebelholl.by</a>
+              </div>
+            </div>
+          </div>
+        </div>
+      </nav>
+    </div>
+    <!-- HEADER ENDS -->
+
+    <!-- LOADING STARTS -->
+    <section class="loading-screen">
+      <div class="loading-content">
+        <p class="loading-text">Мебель <span>вне времени</span></p>
+      </div>
+    </section>
+    <!-- LOADING ENDS -->
+
+    <!-- HERO STARTS -->
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1 class="hero-title" data-animate="slide-up" data-delay="2">
+            <span class="reveal-wrap">
+              <span class="reveal-inner"
+                >Мебель <br />
+                вне времени</span
+              >
+            </span>
+          </h1>
+          <div class="hero-text" data-animate="slide-up" data-delay="2.2">
+            <span class="reveal-wrap">
+              <span class="reveal-inner">
+                Разрабатываем изделия с вневременным и персонализированным
+                дизайном, который свободно адаптируется к различным
+                стилистическим решениям домов и квартир.
+              </span>
+            </span>
+          </div>
+        </div>
+      </div>
+      <video
+        class="hero-bg"
+        autoplay
+        muted
+        loop
+        playsinline
+        preload="none"
+        poster="./FamilyMebel-preview.jpg"
+      >
+        <source src="./1 display.mp4" type="video/mp4" />
+
+        Ваш браузер не поддерживает видео в формате HTML5.
+      </video>
+    </section>
+    <!-- HERO ENDS -->
+
+    <!-- ARTICLE STARTS -->
+    <section class="article">
+      <div class="container">
+        <div class="article-content">
+          <div class="article-text" data-animate="highlight">
+            То, с чем мы решаем жить, — это
+            <span>гораздо больше, чем просто предмет мебели.</span>
+            <span>Это наш спутник</span> в путешествии: оказавшись в нашем доме,
+            он <span>сопровождает на жизненном пути,</span> создавая с нами
+            по-настоящему личные отношения,
+            <span>отражая наше представление о красоте.</span>
+            Он стареет вместе с нами, день за днём обретая тот облик, который
+            приходит только со временем.
+          </div>
+          <img class="article-logo" src="./images/M.svg" />
+        </div>
+      </div>
+    </section>
+    <!-- ARTICLE ENDS -->
+
+    <!-- PROJECTS STARTS -->
+    <section class="projects">
+      <div class="container">
+        <div class="projects-content">
+          <a href="/" class="projects-content-title">
+            <img
+              src="./images/arrow-icon-black.svg"
+              alt=""
+              class="icon arrow-icon"
+            />
+            <span>Все проекты</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Выносим слайдер за пределы контейнера -->
+      <div class="projects-cards-wrapper">
+        <div class="projects-cards">
+          <div class="projects-card card-1">
+            <a href="/" class="projects-card-content">
+              <div class="project-card-text">
+                250 м² продуманной жизни: от мастер-спальни и детских с
+                гардеробными до единого пространства кухни, столовой и гостиной
+              </div>
+              <a href="/">
+                <img
+                  src="./images/arrow-icon-white.svg"
+                  alt=""
+                  class="card-icon"
+                />
+              </a>
+            </a>
+          </div>
+          <div class="projects-card card-2">
+            <a href="/" class="projects-card-content">
+              <div class="project-card-text">
+                90 м² для холостяка: световые сценарии, скрытые двери и эстетика
+                шпона
+              </div>
+              <a href="/">
+                <img
+                  src="./images/arrow-icon-white.svg"
+                  alt=""
+                  class="card-icon"
+                />
+              </a>
+            </a>
+          </div>
+          <div class="projects-card card-3">
+            <a href="/" class="projects-card-content">
+              <div class="project-card-text">
+                Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad
+                autem consequatur eveniet impedit natus odio odit officiis,
+                omnis qui quis, repellat, reprehenderit repudiandae saepe sunt
+                tenetur ullam vitae. Deserunt, fuga.
+              </div>
+              <a href="/">
+                <img
+                  src="./images/arrow-icon-white.svg"
+                  alt=""
+                  class="card-icon"
+                />
+              </a>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- FAMILY BANNER STARTS -->
+    <section class="family">
+      <div class="container">
+        <div class="family-content scroll-reveal delay-2">
+          <video
+            class="family-banner"
+            loop
+            autoplay
+            muted
+            controls
+            preload="metadata"
+            poster="./3 display.mp4"
+          >
+            <source src="./3 display.mp4" type="video/mp4" />
+            Ваш браузер не поддерживает видео.
+          </video>
+
+          <img
+            src="./images/logo.svg"
+            alt="Логотип Family Mebel"
+            class="family-logo"
+          />
+        </div>
+      </div>
+    </section>
+    <!-- FAMILY BANNER ENDS -->
+
+    <!-- PRODUCTS STARTS -->
+    <section class="products">
+      <div class="container">
+        <div class="projects-content">
+          <div class="products-description">
+            <a href="/" class="product-content-title">
+              <img
+                src="./images/arrow-icon-black.svg"
+                alt=""
+                class="icon arrow-icon"
+              />
+              <span>Все продукты</span>
+            </a>
+            <p>
+              Создаем новые предметы мебели с балансом между простой функцией и
+              тем, что сердце видит как красоту и страсть. От эскизов и
+              технической документации до безупречного монтажа — с инженерной
+              точностью, эстетикой и индивидуальностью каждого проекта.
+              <br />
+              <br />
+              В коллаборациях с архитекторами воплощаем сложные функциональные
+              решения для интерьеров любого стиля.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Выносим слайдер за пределы контейнера -->
+      <div class="products-cards-wrapper">
+        <div class="products-cards">
+          <div class="products-card">
+            <a href="/" class="products-card-content">
+              <div class="products-card-image-container">
+                <picture>
+                  <source
+                    srcset="./images/project-card1.avif"
+                    type="image/avif"
+                  />
+                  <source
+                    srcset="./images/project-card1.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    class="products-card-image"
+                    src="./images/project-card1.jpg"
+                    alt="Проект Manifesto"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <a href="/">
+                <img
+                  src="./images/arrow-icon-black.svg"
+                  alt="Подробнее"
+                  class="card-icon"
+                />
+                <h2 class="products-card-title">Manifesto</h2>
+              </a>
+            </a>
+          </div>
+
+          <div class="products-card">
+            <a href="/" class="products-card-content">
+              <div class="products-card-image-container">
+                <picture>
+                  <source
+                    srcset="./images/project-card2.avif"
+                    type="image/avif"
+                  />
+                  <source
+                    srcset="./images/project-card2.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    class="products-card-image"
+                    src="./images/project-card2.jpg"
+                    alt="Проект Мебель-трансформер"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <a href="/">
+                <img
+                  src="./images/arrow-icon-black.svg"
+                  alt="Подробнее"
+                  class="card-icon"
+                />
+                <h2 class="products-card-title">Мебель-трансформер</h2>
+              </a>
+            </a>
+          </div>
+
+          <div class="products-card">
+            <a href="/" class="products-card-content">
+              <div class="products-card-image-container">
+                <picture>
+                  <source
+                    srcset="./images/project-card3.avif"
+                    type="image/avif"
+                  />
+                  <source
+                    srcset="./images/project-card3.webp"
+                    type="image/webp"
+                  />
+                  <img
+                    class="products-card-image"
+                    src="./images/project-card3.jpg"
+                    alt="Проект Гардеробные"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </picture>
+              </div>
+              <a href="/">
+                <img
+                  src="./images/arrow-icon-black.svg"
+                  alt="Подробнее"
+                  class="card-icon"
+                />
+                <h2 class="products-card-title">Гардеробные</h2>
+              </a>
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- PRODUCTS ENDS -->
+    <!-- CONTACTS STARTS -->
+    <section class="contacts">
+      <div class="container">
+        <div class="contacts-content">
+          <div class="contacts-description">
+            <h2 class="contacts-content-title">
+              Ваш проект начинается <br />
+              с одного шага — заявки
+            </h2>
+            <p>
+              Подробно обсудим задачу, предложим варианты реализации и подберём
+              материалы и решения, идеально подходящие именно вам.
+            </p>
+          </div>
+          <form class="contacts-form" id="contactForm">
+            <div class="contacts-input-wrapper">
+              <div class="field">
+                <label for="name" hidden>Имя</label>
+                <input id="name" type="text" name="name" placeholder="Имя" />
+              </div>
+
+              <div class="field">
+                <label for="phone" hidden>Телефон</label>
+                <input
+                  id="phone"
+                  type="tel"
+                  name="phone"
+                  placeholder="Телефон"
+                  aria-describedby="phone-error"
+                />
+                <span id="phone-error" class="error-message" hidden>
+                  Некорректный номер. Попробуйте снова.
+                </span>
+              </div>
+            </div>
+
+            <div class="contacts-btn-wrapper">
+              <button class="contacts-button" type="submit">Отправить</button>
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+    <!-- CONTACTS ENDS -->
+
+    <!-- CYCLE STARTS -->
+    <section class="cycle">
+      <div class="container">
+        <div class="cycle-content">
+          <h2 class="cycle-title">Полный цикл производства</h2>
+          <div class="absolute-line"></div>
+          <div class="cycle-cards-wrapper">
+            <div class="cycle-cards">
+              <!-- Add data-animate and data-delay to each card -->
+              <div data-animate="slide-up" data-delay="0.1" class="cycle-card">
+                <img src="./images/cycle-line.svg" alt="" />
+                <div class="cycle-card-content">
+                  <h3>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner">Обретение формы</span>
+                    </span>
+                  </h3>
+                  <p>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner"
+                        >Ваша история начинается здесь: мы внимательно слушаем,
+                        разбираемся в ваших привычках и потребностях, снимаем
+                        сомнения и превращаем идеи в продуманный проект с точной
+                        сметой.</span
+                      >
+                    </span>
+                  </p>
+                </div>
+              </div>
+
+              <div data-animate="slide-up" data-delay="0.2" class="cycle-card">
+                <img src="./images/cycle-line.svg" alt="" />
+                <div class="cycle-card-content">
+                  <h3>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner">Совершенство в деталях</span>
+                    </span>
+                  </h3>
+                  <p>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner"
+                        >Конструкторы и инженеры разбирают проект на «молекулы».
+                        Каждая деталь выверяется до мелочей, чтобы безупречно
+                        воплотиться в мебели и встроится в ваш интерьер.</span
+                      >
+                    </span>
+                  </p>
+                </div>
+              </div>
+
+              <div data-animate="slide-up" data-delay="0.3" class="cycle-card">
+                <img src="./images/cycle-line.svg" alt="" />
+                <div class="cycle-card-content">
+                  <h3>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner">Атмосфера мастерской</span>
+                    </span>
+                  </h3>
+                  <p>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner"
+                        >Пройдитесь по цехам, понаблюдайте за процессом создания
+                        мебели. Лично выберите рубашку шпона и оттенок покрытия.
+                        Убедитесь, как каждая деталь здесь обретает
+                        эксклюзивность.</span
+                      >
+                    </span>
+                  </p>
+                </div>
+              </div>
+
+              <div data-animate="slide-up" data-delay="0.4" class="cycle-card">
+                <img src="./images/cycle-line.svg" alt="" />
+                <div class="cycle-card-content">
+                  <h3>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner">Идеальная готовность</span>
+                    </span>
+                  </h3>
+                  <p>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner"
+                        >Ваша мебель уже готова. Мы собираем её на фабрике,
+                        проверяем подгонку и эргономику деталей. Все доработки
+                        делаем сразу, чтобы вы получили готовую к монтажу
+                        мебель.</span
+                      >
+                    </span>
+                  </p>
+                </div>
+              </div>
+
+              <div data-animate="slide-up" data-delay="0.5" class="cycle-card">
+                <img src="./images/cycle-line.svg" alt="" />
+                <div class="cycle-card-content">
+                  <h3>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner">Чистый монтаж</span>
+                    </span>
+                  </h3>
+                  <p>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner"
+                        >Интерьер обретает форму и оживает. Монтажники аккуратно
+                        устанавливают каждый элемент и регулируют детали. И вот
+                        пространство, которое с первого дня принимает ваш ритм
+                        жизни.</span
+                      >
+                    </span>
+                  </p>
+                </div>
+              </div>
+
+              <div data-animate="slide-up" data-delay="0.6" class="cycle-card">
+                <img src="./images/cycle-line.svg" alt="" />
+                <div class="cycle-card-content">
+                  <h3>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner">Забота надолго</span>
+                    </span>
+                  </h3>
+                  <p>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner"
+                        >Мебель остается под нашей защитой: помогаем с
+                        доработками, переездами и доукомплектацией. Вы получаете
+                        уверенность, что интерьер сохранится и долгие годы будет
+                        радовать вас.</span
+                      >
+                    </span>
+                  </p>
+                </div>
+              </div>
+
+              <div data-animate="slide-up" data-delay="0.7" class="cycle-card">
+                <img src="./images/cycle-line.svg" alt="" />
+                <div class="cycle-card-content">
+                  <h3>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner">Ваш идеальный интерьер</span>
+                    </span>
+                  </h3>
+                  <p>
+                    <span class="reveal-wrap">
+                      <span class="reveal-inner"
+                        >Завершающий этап, где все элементы гармонично
+                        сочетаются, создавая пространство, которое отражает ваш
+                        стиль и становится идеальным местом для жизни.</span
+                      >
+                    </span>
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- CYCLE ENDS -->
+
+    <!-- DESCRIPTION STARTS -->
+    <section class="description">
+      <div class="container">
+        <div class="description-content">
+          <div class="description-col title">
+            <img src="./images/M-black.svg" alt="" />
+            <h2 class="description-title">
+              M-Family — мебель, которая знает ваш образ жизни
+            </h2>
+          </div>
+          <div class="description-col cards">
+            <div class="card scroll-reveal">
+              <h3>продуманный образ жизни</h3>
+              <p>
+                где каждый элемент интерьера создан под ваши привычки и характер
+              </p>
+            </div>
+            <div class="card scroll-reveal delay-1">
+              <h3>комфортный процесс</h3>
+              <p>с понятными этапами и приятным взаимодействием</p>
+            </div>
+            <div class="card scroll-reveal delay-2">
+              <h3>эксклюзивный опыт</h3>
+              <p>
+                вы можете лично выбрать материалы и понаблюдать в цеху, как
+                создается ваша мебель
+              </p>
+            </div>
+            <div class="card scroll-reveal delay-3">
+              <h3>уверенность в будущем</h3>
+              <p>ваша мебель будет служить вам десятилетиями</p>
+            </div>
+          </div>
+          <div
+            class="description-col description-article scroll-reveal delay-2"
+          >
+            <h3>24 года экспертизы в производстве премиальной мебели</h3>
+            <p>
+              от индивидуальных проектов до комплексных интерьерных решений.
+              2200+ реализованных проектов ежегодно, собственные технологии
+              обработки материалов и разработка уникальной фурнитуры.
+            </p>
+          </div>
+          <div
+            class="description-col description-article scroll-reveal delay-2"
+          >
+            <h3>Производим мебель класса люкс</h3>
+            <p>
+              кухни, гардеробные, двери и перегородки с идеальной геометрией и
+              многоступенчатой отделкой. Совмещаем ручное мастерство с
+              инновациями в кинематике и подсветке
+            </p>
+          </div>
+          <a class="description-col" href="/">
+            <img src="./images/arrow-icon-black.svg" alt="" class="card-icon" />
+            <span>Подробнее</span>
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- DESCRIPTION ENDS -->
+
+    <!-- INSTAGRAM STARTS -->
+    <section class="instagram">
+      <div class="container">
+        <div class="instagram-content">
+          <a href="/" class="instagram-content-title">
+            <img
+              src="./images/arrow-icon-black.svg"
+              alt=""
+              class="icon arrow-icon"
+            />
+            <span>Наш Instagram - @mfamily.by</span>
+          </a>
+        </div>
+      </div>
+
+      <!-- Выносим слайдер за пределы контейнера -->
+      <div class="instagram-cards-wrapper">
+        <div class="instagram-cards">
+          <a href="/" class="instagram-card">
+            <picture>
+              <source srcset="./images/reel1.avif" type="image/avif" />
+              <source srcset="./images/reel1.webp" type="image/webp" />
+              <img
+                class="instagram-card-main"
+                src="./images/reel1.jpg"
+                alt="Интерьер Family Mebel"
+                loading="lazy"
+              />
+            </picture>
+            <img
+              src="./images/copy-icon.svg"
+              class="instagram-image-icon"
+              alt="Иконка копирования"
+            />
+          </a>
+
+          <a href="/" class="instagram-card">
+            <picture>
+              <source srcset="./images/reel2.avif" type="image/avif" />
+              <source srcset="./images/reel2.webp" type="image/webp" />
+              <img
+                class="instagram-card-main"
+                src="./images/reel2.jpg"
+                alt="Интерьер Family Mebel"
+                loading="lazy"
+              />
+            </picture>
+            <img
+              src="./images/copy-icon.svg"
+              class="instagram-image-icon"
+              alt="Иконка копирования"
+            />
+          </a>
+
+          <a href="/" class="instagram-card">
+            <picture>
+              <source srcset="./images/reel3.avif" type="image/avif" />
+              <source srcset="./images/reel3.webp" type="image/webp" />
+              <img
+                class="instagram-card-main"
+                src="./images/reel3.jpg"
+                alt="Интерьер Family Mebel"
+                loading="lazy"
+              />
+            </picture>
+            <img
+              src="./images/video-icon.svg"
+              class="instagram-image-icon"
+              alt="Иконка видео"
+            />
+          </a>
+
+          <a href="/" class="instagram-card">
+            <picture>
+              <source srcset="./images/reel4.avif" type="image/avif" />
+              <source srcset="./images/reel4.webp" type="image/webp" />
+              <img
+                class="instagram-card-main"
+                src="./images/reel4.jpg"
+                alt="Интерьер Family Mebel"
+                loading="lazy"
+              />
+            </picture>
+            <img
+              src="./images/video-icon.svg"
+              class="instagram-image-icon"
+              alt="Иконка видео"
+            />
+          </a>
+
+          <a href="/" class="instagram-card">
+            <picture>
+              <source srcset="./images/reel5.avif" type="image/avif" />
+              <source srcset="./images/reel5.webp" type="image/webp" />
+              <img
+                class="instagram-card-main"
+                src="./images/reel5.jpg"
+                alt="Интерьер Family Mebel"
+                loading="lazy"
+              />
+            </picture>
+            <img
+              src="./images/video-icon.svg"
+              class="instagram-image-icon"
+              alt="Иконка видео"
+            />
+          </a>
+        </div>
+      </div>
+    </section>
+    <!-- INSTAGRAM ENDS -->
+
+    <!-- LAST STARTS -->
+    <section class="last">
+      <div class="container">
+        <div class="last-content">
+          <div class="last-col">
+            <h3>Современные технологии</h3>
+            <p>
+              Безусловно, базовый вектор развития обеспечивает широкому кругу
+              (специалистов) участие в формировании инновационных методов
+              управления процессами! Современные технологии достигли такого
+              уровня, что базовый вектор развития однозначно
+              <br />
+              определяет каждого участника как способного принимать собственные
+              Безусловно, базовый вектор развития обеспечивает широкому кругу
+              (специалистов) участие в формировании инновационных методов
+              управления процессами! Современные технологии достигли такого
+              уровня, что базовый вектор развития однозначно определяет каждого
+              участника как способного принимать собственные
+            </p>
+          </div>
+          <div class="last-col">
+            <h3>Вектор развития</h3>
+            <p>
+              Безусловно, базовый вектор развития обеспечивает широкому кругу
+              (специалистов) участие в формировании инновационных методов
+              управления процессами! <br />
+              Современные технологии достигли такого уровня, что базовый вектор
+              развития Безусловно, базовый вектор развития обеспечивает широкому
+              кругу (специалистов) участие <br />
+              Современные технологии достигли такого уровня, что базовый вектор
+              развития Безусловно, базовый вектор развития обеспечивает широкому
+              кругу (специалистов) участие <br />
+              в формировании инновационных методов управления процессами!
+              Современные технологии достигли такого уровня, что базовый вектор
+              развития
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-top-content">
+          <a class="footer-logo" href="/">
+            <img src="./images/logo.svg" alt="" />
+          </a>
+          <a href="/" class="footer-cta-btn">
+            <img class="card-icon" src="./images/arrow-icon-white.svg" alt="" />
+            Связаться
+          </a>
+        </div>
+        <div class="footer-bottom-content">
+          <div class="footer-line"></div>
+          <div>
+            <div class="footer-links">
+              <a href="/">Политика конфиденциальности</a> |
+              <a href="/">Согласие на обработку персональных данных</a>
+            </div>
+            <div class="footer-subdomen">
+              © 2010–2024 Общество с ограниченной ответственностью "Мебель
+              Холл", является действующим с 26.05.2009 г., дата регистрации в
+              Государственном реестре плательщиков 28.05.2009 г. УНП 191170876.
+            </div>
+          </div>
+          <div class="footer-contacts">
+            <h3>Контакты</h3>
+            <div class="footer-media">
+              <a href="#" class="footer-media-img">
+                <img src="./images/tg.svg" alt="" />
+              </a>
+              <a href="#" class="footer-media-img">
+                <img src="./images/instagram.svg" alt="" />
+              </a>
+              <a href="#" class="footer-media-img">
+                <img src="./images/yt.svg" alt="" />
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </footer>
+    <!-- LAST ENDS -->
+  </body>
+  <!-- SCRIPT -->
+  <script src="js/main.js" defer></script>
+</html>

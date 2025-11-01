@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Document</title>
     <!-- STYLE -->
-    <link rel="stylesheet" href="./css/styles.min.css" />
+    <link rel="stylesheet" href="./css/style.css" />
   </head>
   <body>
     <!-- HEADER STARTS -->
@@ -219,7 +219,7 @@
       </div>
     </section>
     <!-- ARTICLE ENDS -->
-
+    
     <!-- PROJECTS STARTS -->
     <section class="projects">
       <div class="container">
@@ -238,7 +238,18 @@
       <!-- Выносим слайдер за пределы контейнера -->
       <div class="projects-cards-wrapper">
         <div class="projects-cards">
-          <div class="projects-card card-1">
+          <div class="projects-card">
+            <picture>
+              <!-- Добавьте соответствующие форматы когда они будут готовы -->
+              <!-- <source srcset="./images/product-card1.avif" type="image/avif"> -->
+              <!-- <source srcset="./images/product-card1.webp" type="image/webp"> -->
+              <img
+                src="./images/product-card1.jpg"
+                alt="Проект 1: 250 м² продуманной жизни с мастер-спальней, детскими и единым пространством кухни-гостиной"
+                class="projects-card-bg"
+                loading="lazy"
+              />
+            </picture>
             <a href="/" class="projects-card-content">
               <div class="project-card-text">
                 250 м² продуманной жизни: от мастер-спальни и детских с
@@ -247,13 +258,23 @@
               <a href="/">
                 <img
                   src="./images/arrow-icon-white.svg"
-                  alt=""
+                  alt="Перейти к проекту"
                   class="card-icon"
                 />
               </a>
             </a>
           </div>
-          <div class="projects-card card-2">
+          <div class="projects-card">
+            <picture>
+              <!-- <source srcset="./images/product-card2.avif" type="image/avif"> -->
+              <!-- <source srcset="./images/product-card2.webp" type="image/webp"> -->
+              <img
+                src="./images/product-card2.jpg"
+                alt="Проект 2: 90 м² для холостяка со световыми сценариями, скрытыми дверями и эстетикой шпона"
+                class="projects-card-bg"
+                loading="lazy"
+              />
+            </picture>
             <a href="/" class="projects-card-content">
               <div class="project-card-text">
                 90 м² для холостяка: световые сценарии, скрытые двери и эстетика
@@ -262,13 +283,23 @@
               <a href="/">
                 <img
                   src="./images/arrow-icon-white.svg"
-                  alt=""
+                  alt="Перейти к проекту"
                   class="card-icon"
                 />
               </a>
             </a>
           </div>
-          <div class="projects-card card-3">
+          <div class="projects-card">
+            <picture>
+              <!-- <source srcset="./images/product-card3.avif" type="image/avif"> -->
+              <!-- <source srcset="./images/product-card3.webp" type="image/webp"> -->
+              <img
+                src="./images/product-card3.jpg"
+                alt="Проект 3: Современный интерьер с продуманной планировкой"
+                class="projects-card-bg"
+                loading="lazy"
+              />
+            </picture>
             <a href="/" class="projects-card-content">
               <div class="project-card-text">
                 Lorem ipsum dolor sit amet, consectetur adipisicing elit. Ad
@@ -279,7 +310,7 @@
               <a href="/">
                 <img
                   src="./images/arrow-icon-white.svg"
-                  alt=""
+                  alt="Перейти к проекту"
                   class="card-icon"
                 />
               </a>
@@ -288,6 +319,7 @@
         </div>
       </div>
     </section>
+    <!-- PROJECTS ENDS -->
 
     <!-- FAMILY BANNER STARTS -->
     <section class="family">
@@ -908,5 +940,5 @@
     <!-- LAST ENDS -->
   </body>
   <!-- SCRIPT -->
-  <script src="js/main.min.js" defer></script>
+  <script src="js/main.js" defer></script>
 </html>
